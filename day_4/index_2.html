@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <style>
+      table {
+        border-collapse: collapse;
+        border-style: solid;
+      }
+    </style>
   </head>
   <body>
     <h1>hello</h1>
@@ -13,5 +19,88 @@
       <li>blue</li>
     </ul>
     <p>Lorem ipsum dolor sit amet.</p>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>year</th>
+          <th>group</th>
+          <th>language</th>
+          <th>done</th>
+          <th>passes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="4">2022</td>
+          <td rowspan="2">Elzero</td>
+          <td>html</td>
+          <td colspan="2">yes</td>
+        </tr>
+        <tr>
+          <td>js</td>
+          <td>yes</td>
+          <td>no</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Jue Jue</td>
+          <td>css</td>
+          <td colspan="2">no</td>
+        </tr>
+        <tr>
+          <td>python</td>
+          <td>no</td>
+          <td>yes</td>
+        </tr>
+        <tr>
+          <td colspan="3">total</td>
+          <td colspan="2">yes</td>
+        </tr>
+      </tbody>
+    </table>
+    <a href="//google.com" target="_blank"
+      >google
+      <div>
+        img
+        <img src="//picsum.photos/200/200 " alt="logo" />
+      </div>
+    </a>
+    <br />
+    <input type="text" placeholder="Enter your name" />
+    <input type="button" value="log in" /> <br />
+    <table border="2">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>City</th>
+          <th>Country</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Aung</td>
+          <td rowspan="2">10</td>
+          <td>Yangon</td>
+          <td rowspan="4">Myanmar</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>htet</td>
+          <td>Mdy</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td rowspan="2">Jue</td>
+          <td rowspan="2">15</td>
+          <td rowspan="2">Tgi</td>
+        </tr>
+        <tr>
+          <td>4</td>
+        </tr>
+      </tbody>
+    </table>
+    iframe
   </body>
 </html>
