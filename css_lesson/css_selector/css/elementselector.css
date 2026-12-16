@@ -1,0 +1,23 @@
+h1{
+    color: blueviolet;
+ }
+ p {
+    color: green;
+ }
+ button {
+    padding: 12px;
+    color: red;
+    background-color: goldenrod;
+    border-radius: 20px;
+ }
+ a {
+    color: brown;
+    font-size: large;
+    text-decoration-line: none;
+    text-transform: lowercase;
+ }
+ img {
+  border-radius: 300px;
+  border: 30px solid greenyellow;
+    
+ }

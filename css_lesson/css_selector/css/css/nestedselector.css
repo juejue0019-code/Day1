@@ -1,0 +1,16 @@
+.section1 h1  {
+    color: blueviolet;
+}
+.section1 p {
+    color: aqua;
+}
+.section2 img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.section2 p {
+    color: brown;
+    font-size: xx-large;
+    font-style: italic;
+}
